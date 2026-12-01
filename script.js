@@ -45,6 +45,109 @@ const parseDateInput = value => {
 };
 
 /**
+ * Common email providers, most used first. Typing "@" and a letter fills in
+ * the first one that starts with it, so "@h" gives "@hotmail.com". The
+ * suggestion follows what's typed next ("@hotmail.co." gives hotmail.co.uk)
+ * and is dropped once nothing matches, so other addresses type normally.
+ * Keep this list the same as the one in the-cat-matchmaker/js/main.js.
+ */
+const EMAIL_DOMAINS = [
+    "gmail.com",
+    "googlemail.com",
+    "gmx.com",
+    "gmx.co.uk",
+    "hotmail.com",
+    "hotmail.co.uk",
+    "outlook.com",
+    "live.com",
+    "live.co.uk",
+    "yahoo.com",
+    "yahoo.co.uk",
+    "ymail.com",
+    "icloud.com",
+    "me.com",
+    "mac.com",
+    "msn.com",
+    "aol.com",
+    "btinternet.com",
+    "sky.com",
+    "virginmedia.com",
+    "talktalk.net",
+    "protonmail.com",
+    "proton.me",
+    "pm.me",
+    "mail.com",
+    "zoho.com",
+    "fastmail.com",
+];
+
+/**
+ * Cuts a provider's domain typed again after itself back to one copy:
+ * "jo@gmail.commail.com" and "jo@gmail.com@gmail.com" become "jo@gmail.com".
+ * @param {string} value - The email address
+ * @returns {string} The address with any repeat removed
+ */
+const fixRepeatedDomain = value => {
+    const at = value.indexOf("@");
+    if (at === -1) return value;
+    const domain = value.slice(at + 1).toLowerCase();
+    const known = EMAIL_DOMAINS.find(
+        d => domain.length > d.length && domain.startsWith(d) && `@${d}`.endsWith(domain.slice(d.length)),
+    );
+    return known ? value.slice(0, at + 1 + known.length) : value;
+};
+
+// The suggestion last filled in for each email field, so the next key can follow it.
+const emailSuggestions = new WeakMap();
+
+/**
+ * Fills in email providers as someone types, drops spaces, and undoes a
+ * repeated domain. Same as completeEmail in the-cat-matchmaker/js/main.js.
+ * @param {HTMLInputElement} input - Email input element
+ * @param {InputEvent} event - The input event
+ */
+const completeEmail = (input, event) => {
+    let value = input.value.replace(/\s+/g, "");
+    const last = emailSuggestions.get(input);
+    emailSuggestions.delete(input);
+
+    if (event?.inputType === "insertText" && event.data) {
+        const data = event.data;
+        const suggest = (before, typed, domain, extra = "") => {
+            value = before + domain;
+            emailSuggestions.set(input, { before, typed, domain, extra, value });
+        };
+
+        if (last && value === last.value + data) {
+            // Typing on from a suggestion: follow it to another provider...
+            const { before, domain } = last;
+            const typed = last.typed + data;
+            const lower = typed.toLowerCase();
+            const match = last.extra ? null : EMAIL_DOMAINS.find(d => d.startsWith(lower));
+
+            // ...or, when it's added to the end of the shown address, drop it
+            // while it repeats part of it, like the "mail.com" in "gmail.commail.com".
+            let extra = null;
+            if (last.extra) extra = last.extra + data;
+            else if (lower.startsWith(domain)) extra = lower.slice(domain.length);
+            else if (data.length > 1 || data === "@") extra = data;
+
+            if (match) suggest(before, typed, match);
+            else if (extra !== null && `@${domain}`.includes(extra.toLowerCase())) suggest(before, last.typed, domain, extra);
+            else value = extra === null ? before + typed : before + domain + extra;
+        } else {
+            // The first character after "@".
+            const at = value.lastIndexOf("@");
+            const match = at !== -1 && value.slice(at + 1) === data && EMAIL_DOMAINS.find(d => d.startsWith(data.toLowerCase()));
+            if (match) suggest(value.slice(0, at + 1), data, match);
+        }
+    }
+
+    value = fixRepeatedDomain(value);
+    if (input.value !== value) input.value = value;
+};
+
+/**
  * Trims leading/trailing whitespace from common text inputs.
  * Keeps UX identical while preventing accidental spaces breaking validation.
  * @param {HTMLFormElement} form - The form being submitted
@@ -418,21 +521,13 @@ if (phoneInput) {
 }
 
 /**
- * Adds "@gmail.com" suffix if user types "@" at the end of the email input - id="email"
+ * Fills in common email providers ("@h" gives "@hotmail.com"), drops spaces
+ * and undoes a repeated domain ("@gmail.commail.com") - id="email"
  */
 
 const emailInput = document.getElementById("email");
 if (emailInput) {
-    emailInput.addEventListener("input", () => {
-        const value = emailInput.value.trim();
-        if (value.endsWith("@g")) {
-            emailInput.value = `${value}gmail.com`;
-            return;
-        }
-
-        // Prevent accidental trailing spaces which fail native email validation
-        emailInput.value = value;
-    });
+    emailInput.addEventListener("input", event => completeEmail(emailInput, event));
 }
 
 // Ensures postcode is uppercase, 8 characters total, with 1 being a space character between each 3 characters - id="postcode"
