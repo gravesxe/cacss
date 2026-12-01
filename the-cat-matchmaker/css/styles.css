@@ -1980,6 +1980,7 @@
     }
 
     .home-match-card {
+        container-type: inline-size;
         inline-size: 100%;
         max-inline-size: 28rem;
         margin-inline: auto;
@@ -2018,13 +2019,17 @@
         color: var(--text-secondary);
     }
 
-    /* Pill tags, as on the original site */
+    /* Pill tags, as on the original site. A fixed radius makes a full pill on
+       one line and a rounded box if the text has to wrap on a narrow screen. */
     .home-match-need,
     .home-match-badge {
         display: inline-block;
+        max-inline-size: 100%;
         padding: var(--space-1) var(--space-3);
-        border-radius: 999px;
+        border-radius: var(--radius-lg);
         font-size: var(--text-sm);
+        line-height: var(--leading-snug);
+        text-wrap: balance;
     }
 
     /* The checks as separate pills, side by side */
@@ -2037,8 +2042,10 @@
         list-style: none;
     }
 
-    /* One rhythm for the name and pills, so they never touch */
+    /* One rhythm for the name and pills, so they never touch. The min width
+       lets the column shrink so long text wraps instead of pushing out. */
     .home-match-row > div {
+        min-inline-size: 0;
         display: flex;
         flex-direction: column;
         align-items: flex-start;
@@ -2059,6 +2066,47 @@
     .home-match-badge {
         background: var(--positive-soft);
         color: var(--positive);
+    }
+
+    /* On a narrow card the pills run full width under the photo and name, so
+       "Needs a gentle sitter" stays on one line instead of wrapping inside a
+       squeezed column and leaving empty space inside the pill. */
+    @container (width < 17rem) {
+        .home-match-row {
+            grid-template-columns: 3.5rem 1fr;
+            column-gap: var(--space-3);
+            row-gap: var(--space-2);
+        }
+
+        .home-match-row > div {
+            display: contents;
+        }
+
+        .home-match-photo {
+            grid-column: 1;
+            grid-row: 1 / span 2;
+            inline-size: 3.5rem;
+            block-size: 3.5rem;
+        }
+
+        .home-match-name {
+            grid-column: 2;
+            grid-row: 1;
+            align-self: end;
+        }
+
+        .home-match-meta {
+            grid-column: 2;
+            grid-row: 2;
+            align-self: start;
+        }
+
+        .home-match-need,
+        .home-match-badges {
+            grid-column: 1 / -1;
+            grid-row: 3;
+            justify-self: start;
+        }
     }
 
     .home-match-divider {
