@@ -1,0 +1,905 @@
+<!doctype html>
+<html lang="en-GB">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+        <title>Drop-In Cat Sitters Across the UK | The Cat Matchmaker</title>
+        <meta
+            name="description"
+            content="Drop-in cat sitting across the UK. Local sitters who are DBS-checked, insured and trained, personally matched to your cat, with daily photo updates."
+        />
+        <!-- Add once live: <link rel="canonical" href="https://YOUR-DOMAIN/cat-owners"> -->
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Drop-In Cat Sitters Across the UK | The Cat Matchmaker" />
+        <meta
+            property="og:description"
+            content="Local cat sitters, DBS-checked, insured and trained, personally matched to your cat."
+        />
+        <meta name="theme-color" content="#f7f4ee" />
+        <link rel="icon" type="image/png" href="assets/favicon.png" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap"
+        />
+        <link rel="stylesheet" href="css/styles.css" />
+        <script type="module" src="js/main.js"></script>
+        <script type="application/ld+json">
+            [
+                {
+                    "@context": "https://schema.org",
+                    "@type": "Organization",
+                    "name": "The Cat Matchmaker",
+                    "description": "Vetted, insured, DBS-checked local cat sitters across the UK, matched to your cat by hand.",
+                    "areaServed": "GB"
+                },
+                {
+                    "@context": "https://schema.org",
+                    "@type": "FAQPage",
+                    "mainEntity": [
+                        {
+                            "@type": "Question",
+                            "name": "How much does a cat sitter cost?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "A standard visit is £17 and an extended visit is £22. Send your dates, how many cats you have, how many visits a day you'd like and your full postcode, and we'll confirm the total."
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "How often should a cat sitter visit?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Cats should be checked at least once a day, and we recommend two visits a day for most cats. Older cats and cats with health needs may need more. Tell us about your cat's routine and we'll help you choose."
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "How long are visits?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Standard visits are 20 to 25 minutes and extended visits are 40 to 45 minutes. An extended visit gives a shy or sociable cat more time to settle, play and relax with their sitter."
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "Is a cat sitter better than a cattery?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Many cats find boarding stressful because they're taken out of their home and transported. With a sitter, your cat stays on familiar territory, where they feel safest."
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "How are your cat sitters vetted?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Every sitter is interviewed, reference-checked, DBS-checked, insured, and trained before they look after any cat."
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "How does matching work?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Tell us your dates, postcode and what your cat is like. We choose the sitters best suited to your cat's routine and personality and send them to you, and you decide who comes into your home."
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "Will I meet the sitter before I go?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Yes. Your sitter comes to your home for a meet and greet before your trip."
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "Are meet-and-greets free?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Each booking comes with a free meet-and-greet. If you would like to meet a sitter without placing a booking, there is a one-off visit fee. The fee is non-refundable and non-transferable."
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "What should I leave for my cat sitter?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Feeding instructions and where the food is kept, litter details, any medication and how to give it, your vet's name and number, an emergency contact, and the best way to reach you while you're away."
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "What if my cat needs a vet while I'm away?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Leave your vet's details, an emergency contact and how to reach you. If something seems wrong, your sitter will contact you. I'm involved in every booking and can step in if needed."
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "Can you look after a shy cat or one who needs medication?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Yes. Tell us when you enquire. We match on temperament, and our sitters are trained to settle nervous cats and to notice changes in appetite or mood."
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "Will I get updates while I'm away?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Yes. You'll get daily photo updates, and personal support from me from your first enquiry until you're home."
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "How far ahead should I book, and where do you cover?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Sitters get busy around the holidays, so enquire as soon as your plans are confirmed. We started in London and work with local sitters across the UK. Send your postcode and we'll match you with someone near you."
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "Can my sitter brush my cat?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Yes. If your cat is comfortable being brushed, your sitter can do it."
+                            }
+                        }
+                    ]
+                }
+            ]
+        </script>
+    </head>
+    <body>
+        <a class="nav-skip-link" href="#main">Skip to content</a>
+
+        <header class="nav-bar">
+            <div class="nav-inner layout-container">
+                <a class="nav-brand" href="home.html">
+                    <img class="nav-brand-logo" src="assets/logo.png" width="362" height="616" alt="" />
+                    <span class="nav-brand-text">
+                        <span class="nav-brand-name">The Cat Matchmaker</span>
+                        <span class="nav-brand-tagline">By Cats and Kittens Sitter</span>
+                    </span>
+                </a>
+                <a class="nav-back btn btn-secondary btn-small" href="https://catsandkittenssitter.co.uk"
+                    >Back to Cats and Kittens Sitter</a
+                >
+                <nav class="nav-menu" aria-label="Main">
+                    <button class="nav-menu-button" type="button" popovertarget="nav-links" aria-controls="nav-links">
+                        Menu
+                    </button>
+                    <div class="nav-panel" id="nav-links" popover="auto">
+                        <ul class="nav-links nav-links-sections" role="list" aria-label="On this page">
+                            <li><a class="nav-link" href="#how">How it works</a></li>
+                            <li><a class="nav-link" href="#prices">Prices</a></li>
+                            <li><a class="nav-link" href="#updates">Daily updates</a></li>
+                            <li><a class="nav-link" href="#why">Why us</a></li>
+                            <li><a class="nav-link" href="#faq">FAQ</a></li>
+                            <li><a class="nav-link" href="#enquire">Enquire</a></li>
+                        </ul>
+                        <ul class="nav-links nav-links-pages" role="list">
+                            <li><a class="nav-link" href="cat-owners.html" aria-current="page">For cat owners</a></li>
+                            <li><a class="nav-link" href="cat-sitters.html">For cat sitters</a></li>
+                            <li class="nav-links-back">
+                                <a class="nav-link" href="https://catsandkittenssitter.co.uk"
+                                    >Back to Cats and Kittens Sitter</a
+                                >
+                            </li>
+                        </ul>
+                    </div>
+                </nav>
+                <a class="nav-cta btn btn-primary btn-small" href="#enquire">Find a sitter</a>
+            </div>
+        </header>
+
+        <main id="main">
+            <section class="hero">
+                <div class="hero-layout layout-container">
+                    <div>
+                        <h1 class="hero-title">Drop-in cat sitters, personally matched to your cat</h1>
+                        <p class="hero-lede">
+                            Drop-in visits keep your cat where they feel safest: at home. I'll personally match you with
+                            a local sitter who suits your cat, not one picked by an algorithm. Every sitter is
+                            DBS-checked, insured, and trained. I'm an experienced London cat sitter building a trusted
+                            community of sitters and cat parents across the UK, and you'll get daily photo updates and
+                            my personal support from your first enquiry until you're home.
+                        </p>
+                        <div class="hero-actions">
+                            <a class="btn btn-primary" href="#enquire">Find my cat a sitter</a>
+                        </div>
+                    </div>
+                    <div class="hero-media">
+                        <img
+                            src="assets/cat-owner-hero.jpg"
+                            width="1600"
+                            height="1200"
+                            alt="A black cat stretched out on a bed at home"
+                            fetchpriority="high"
+                        />
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="how" aria-labelledby="how-title">
+                <div class="layout-container">
+                    <div class="section-head">
+                        <span class="section-label">What to expect</span>
+                        <h2 class="section-title" id="how-title">From first enquiry to coming home</h2>
+                    </div>
+                    <ol class="steps-list">
+                        <li class="steps-item">
+                            <span class="steps-number" aria-hidden="true">1</span>
+                            <h3 class="steps-title">Enquire</h3>
+                            <p class="steps-text">
+                                Send your dates, postcode and a few details about your cat, including any shyness or
+                                medication.
+                            </p>
+                        </li>
+                        <li class="steps-item">
+                            <span class="steps-number" aria-hidden="true">2</span>
+                            <h3 class="steps-title">Choose your match</h3>
+                            <p class="steps-text">
+                                We send you the sitters best suited to your cat, and you have the final say.
+                            </p>
+                        </li>
+                        <li class="steps-item">
+                            <span class="steps-number" aria-hidden="true">3</span>
+                            <h3 class="steps-title">Meet and greet</h3>
+                            <p class="steps-text">
+                                Your sitter visits your home before your trip so your cat can meet them.
+                            </p>
+                        </li>
+                        <li class="steps-item">
+                            <span class="steps-number" aria-hidden="true">4</span>
+                            <h3 class="steps-title">Relax while you're away</h3>
+                            <p class="steps-text">
+                                You get daily photo updates and personal support until you're back.
+                            </p>
+                        </li>
+                    </ol>
+                </div>
+            </section>
+
+            <section class="section section-alt" id="prices" aria-labelledby="prices-title">
+                <div class="layout-container">
+                    <div class="section-head">
+                        <span class="section-label">Visits and prices</span>
+                        <h2 class="section-title" id="prices-title">Choose the visit length that suits your cat</h2>
+                        <p class="section-lede">
+                            Every visit covers feeding, fresh water, litter, play, and company, with an eye on your
+                            cat's health, behaviour, and mood.
+                        </p>
+                    </div>
+
+                    <div class="owners-prices-wrap" role="region" aria-labelledby="visit-prices" tabindex="0">
+                        <table class="owners-prices-table">
+                            <caption id="visit-prices">
+                                Visit prices
+                            </caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Visit</th>
+                                    <th scope="col">Length</th>
+                                    <th scope="col">One visit</th>
+                                    <th scope="col">Two visits</th>
+                                    <th scope="col">Three visits</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">Standard visit</th>
+                                    <td class="owners-prices-length" data-label="Length">20 to 25 minutes</td>
+                                    <td class="owners-prices-price" data-label="One visit">£17</td>
+                                    <td class="owners-prices-price" data-label="Two visits">£34</td>
+                                    <td class="owners-prices-price" data-label="Three visits">£51</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Extended visit</th>
+                                    <td class="owners-prices-length" data-label="Length">40 to 45 minutes</td>
+                                    <td class="owners-prices-price" data-label="One visit">£22</td>
+                                    <td class="owners-prices-price" data-label="Two visits">£44</td>
+                                    <td class="owners-prices-price" data-label="Three visits">£66</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="owners-prices-wrap" role="region" aria-labelledby="extra-prices" tabindex="0">
+                        <table class="owners-prices-table">
+                            <caption id="extra-prices">
+                                Extra services
+                            </caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Service</th>
+                                    <th scope="col">Details</th>
+                                    <th scope="col">Price</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">Extra cats</th>
+                                    <td class="owners-prices-desc" data-label="Details">
+                                        The standard rate covers up to two cats
+                                    </td>
+                                    <td class="owners-prices-price" data-label="Price">£6 per cat per visit</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Giving medication</th>
+                                    <td class="owners-prices-desc" data-label="Details">
+                                        For medication given directly, such as tablets, injections, or drops. Medication
+                                        hidden in food and flea and worm spot-on treatments are free.
+                                    </td>
+                                    <td class="owners-prices-price" data-label="Price">£5 per visit</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Emergency vet visit</th>
+                                    <td class="owners-prices-desc" data-label="Details">
+                                        Covers transport to and from the vet and one hour at the vet. The price depends
+                                        on distance and time.
+                                    </td>
+                                    <td class="owners-prices-price" data-label="Price">
+                                        From £50, then £15 per extra 30 minutes
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Returning keys</th>
+                                    <td class="owners-prices-desc" data-label="Details">
+                                        Keys normally go back through your letterbox after the last visit. If you'd like
+                                        your sitter to return them after you're home, there's a charge.
+                                    </td>
+                                    <td class="owners-prices-price" data-label="Price">£10</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Bank holidays and peak dates</th>
+                                    <td class="owners-prices-desc" data-label="Details">
+                                        Bank holidays, Christmas Eve, Christmas Day, Boxing Day, New Year's Eve and New
+                                        Year's Day
+                                    </td>
+                                    <td class="owners-prices-price" data-label="Price">Double the visit rate</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Collecting post and watering plants</th>
+                                    <td class="owners-prices-desc" data-label="Details">Within reason</td>
+                                    <td class="owners-prices-price" data-label="Price">Free</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="owners-prices-note">Please enquire for an exact quote.</p>
+                </div>
+            </section>
+
+            <section class="section" id="updates" aria-labelledby="updates-title">
+                <div class="layout-container layout-split">
+                    <div class="section-prose">
+                        <span class="section-label">Peace of mind</span>
+                        <h2 class="section-title" id="updates-title">Daily photo updates while you're away</h2>
+                        <p>
+                            Your sitter sends a photo and a note after every visit, so you won't have to wonder how your
+                            cat is doing.
+                        </p>
+                        <ul class="list-check" role="list">
+                            <li>A real photo of your cat, every visit</li>
+                            <li>Notes on appetite, mood, and medication</li>
+                            <li>Backup support if you need it</li>
+                        </ul>
+                    </div>
+                    <figure class="phone-frame">
+                        <div class="phone-screen">
+                            <div class="phone-header">
+                                <img
+                                    class="phone-avatar"
+                                    src="assets/lina-pfp3.jpg"
+                                    width="1600"
+                                    height="1200"
+                                    alt=""
+                                    loading="lazy"
+                                />
+                                <p class="phone-sender">
+                                    <span class="phone-sender-name">Your sitter</span>
+                                    <span class="phone-time">Today, 6:42pm</span>
+                                </p>
+                            </div>
+                            <div class="phone-messages">
+                                <div class="phone-message">
+                                    <img
+                                        class="phone-photo"
+                                        src="assets/minu-sleep.jpg"
+                                        width="1200"
+                                        height="1600"
+                                        alt="Minu asleep at home"
+                                        loading="lazy"
+                                    />
+                                    <p>Minu came out to say hello today and ate all his dinner.</p>
+                                </div>
+                                <div class="phone-message">
+                                    <p>Medication given and fresh water topped up. He's settled on the sofa now.</p>
+                                </div>
+                                <figcaption class="phone-caption">Example update</figcaption>
+                            </div>
+                        </div>
+                    </figure>
+                </div>
+            </section>
+
+            <section class="section section-alt" id="why" aria-labelledby="why-title">
+                <div class="layout-container">
+                    <div class="section-head">
+                        <span class="section-label">Why us</span>
+                        <h2 class="section-title" id="why-title">Why cat owners choose The Cat Matchmaker</h2>
+                    </div>
+                    <div class="compare-grid">
+                        <div class="compare-card compare-card-theirs">
+                            <h3 class="compare-title">Big booking apps</h3>
+                            <ul class="list-cross" role="list">
+                                <li>A quick ID check</li>
+                                <li>Profiles ranked by an algorithm</li>
+                                <li>An automated helpdesk</li>
+                                <li>Sitters often without proper backing</li>
+                            </ul>
+                        </div>
+                        <div class="compare-card compare-card-ours">
+                            <h3 class="compare-title">The Cat Matchmaker</h3>
+                            <ul class="list-check" role="list">
+                                <li>Interviewed and reference-checked</li>
+                                <li>DBS-checked, insured, and trained</li>
+                                <li>Matched by hand to your cat</li>
+                                <li>Personal support from me, start to finish</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="layout-grid owners-why-cards">
+                        <div class="card">
+                            <div class="card-icon card-icon-heart-pulse" aria-hidden="true"></div>
+                            <h3 class="card-title">More than a food top-up</h3>
+                            <p class="card-text">
+                                Sitters watch for small changes in appetite or mood and know how to settle a nervous
+                                cat.
+                            </p>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon card-icon-coins" aria-hidden="true"></div>
+                            <h3 class="card-title">Fair pay for local sitters</h3>
+                            <p class="card-text">
+                                Booking through us supports local cat sitters across London and the UK, with fair pay
+                                for their time and care.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="faq">
+                <div class="faq-layout layout-container">
+                    <div class="section-head">
+                        <span class="section-label">FAQ</span>
+                        <h2 class="section-title" id="faq-title">Frequently Asked Questions about cat-sitting</h2>
+                    </div>
+                    <div class="faq-list" role="group" aria-labelledby="faq-title">
+                        <details class="faq-item">
+                            <summary class="faq-question">How much does a cat sitter cost?</summary>
+                            <p class="faq-answer">
+                                A standard visit is £17 and an extended visit is £22. Send your dates, how many cats you
+                                have, how many visits a day you'd like and your full postcode, and we'll confirm the
+                                total.
+                            </p>
+                        </details>
+                        <details class="faq-item">
+                            <summary class="faq-question">How often should a cat sitter visit?</summary>
+                            <p class="faq-answer">
+                                Cats should be checked at least once a day, and we recommend two visits a day for most
+                                cats. Older cats and cats with health needs may need longer length visits. Tell us about
+                                your cat's routine and we'll help you choose.
+                            </p>
+                        </details>
+                        <details class="faq-item">
+                            <summary class="faq-question">How long are visits?</summary>
+                            <p class="faq-answer">
+                                Standard visits are 20 to 25 minutes and extended visits are 40 to 45 minutes. An
+                                extended visit gives a shy or sociable cat more time to settle, play and relax with
+                                their sitter.
+                            </p>
+                        </details>
+                        <details class="faq-item">
+                            <summary class="faq-question">Is a cat sitter better than a cattery?</summary>
+                            <p class="faq-answer">
+                                Many cats find boarding stressful because they're taken out of their home and
+                                transported. With a sitter, your cat stays on familiar territory, where they feel
+                                safest.
+                            </p>
+                        </details>
+                        <details class="faq-item">
+                            <summary class="faq-question">How are your cat sitters vetted?</summary>
+                            <p class="faq-answer">
+                                Every sitter is interviewed, reference-checked, DBS-checked, insured, and trained before
+                                they look after any cat.
+                            </p>
+                        </details>
+                        <details class="faq-item">
+                            <summary class="faq-question">How does matching work?</summary>
+                            <p class="faq-answer">
+                                Tell us your dates, postcode and what your cat is like. We choose the sitters best
+                                suited to your cat's routine and personality and send them to you, and you decide who
+                                comes into your home.
+                            </p>
+                        </details>
+                        <details class="faq-item">
+                            <summary class="faq-question">Will I meet the sitter before I go?</summary>
+                            <p class="faq-answer">
+                                Yes. Your sitter comes to your home for a meet and greet before your trip.
+                            </p>
+                        </details>
+                        <details class="faq-item">
+                            <summary class="faq-question">Are meet-and-greets free?</summary>
+                            <p class="faq-answer">
+                                Each booking comes with a free meet-and-greet. If you would like to meet a sitter
+                                without placing a booking, there is a one-off visit fee. The fee is non-refundable and
+                                non-transferable.
+                            </p>
+                        </details>
+                        <details class="faq-item">
+                            <summary class="faq-question">What should I leave for my cat sitter?</summary>
+                            <p class="faq-answer">
+                                Feeding instructions and where the food is kept, litter details, any medication and how
+                                to give it, your vet's name and number, an emergency contact, and the best way to reach
+                                you while you're away.
+                            </p>
+                        </details>
+                        <details class="faq-item">
+                            <summary class="faq-question">What if my cat needs a vet while I'm away?</summary>
+                            <p class="faq-answer">
+                                Leave your vet's details, an emergency contact and how to reach you. If something seems
+                                wrong, your sitter will contact you. I'm involved in every booking and will be on-hand
+                                to make any arrangements if needed.
+                            </p>
+                        </details>
+                        <details class="faq-item">
+                            <summary class="faq-question">
+                                Can you look after a shy cat or one who needs medication?
+                            </summary>
+                            <p class="faq-answer">
+                                Yes. Tell us when you enquire. We match on temperament, and our sitters are trained to
+                                settle nervous cats and to notice changes in appetite or mood.
+                            </p>
+                        </details>
+                        <details class="faq-item">
+                            <summary class="faq-question">Will I get updates while I'm away?</summary>
+                            <p class="faq-answer">
+                                Yes. You'll get daily photo updates, and personal support from me from your first
+                                enquiry until you're home.
+                            </p>
+                        </details>
+                        <details class="faq-item">
+                            <summary class="faq-question">How far ahead should I book, and where do you cover?</summary>
+                            <p class="faq-answer">
+                                Sitters get busy around the holidays, so enquire as soon as your plans are confirmed. We
+                                started in London and work with local sitters across the UK. Send your postcode and
+                                we'll match you with someone near you.
+                            </p>
+                        </details>
+                        <details class="faq-item">
+                            <summary class="faq-question">Can my sitter brush my cat?</summary>
+                            <p class="faq-answer">
+                                Yes. If your cat is comfortable being brushed, your sitter can do it.
+                            </p>
+                        </details>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section section-alt" id="enquire" aria-labelledby="enquire-title">
+                <div class="layout-container owners-enquire">
+                    <div class="section-prose">
+                        <span class="section-label">Get started</span>
+                        <h2 class="section-title" id="enquire-title">Find your cat's sitter</h2>
+                        <p>
+                            Tell us about your cat and your dates, and we'll personally match you with a vetted local
+                            sitter. All fields are required unless marked optional.
+                        </p>
+                    </div>
+
+                    <div class="form-panel">
+                        <form
+                            class="form-grid"
+                            action="https://script.google.com/macros/s/AKfycbwaOGo6NiEvxEarFX-3t05aU9bWdmfjpKxCny0eh2QVDix0jXHCdxq1B3IyIkEfECTdYg/exec"
+                            method="post"
+                            aria-labelledby="enquire-title"
+                            data-thanks="enquiry-thanks"
+                        >
+                            <div class="form-field form-field-wide">
+                                <label class="form-label" for="enquiry-name">Full name</label>
+                                <input
+                                    class="form-input"
+                                    id="enquiry-name"
+                                    name="full_name"
+                                    autocomplete="name"
+                                    maxlength="100"
+                                    pattern=".*\S\s+\S.*"
+                                    required
+                                    data-error="enquiry-name-error"
+                                />
+                                <p class="form-error" id="enquiry-name-error">
+                                    <span class="util-visually-hidden">Error: </span>Enter your first and last name
+                                </p>
+                            </div>
+                            <div class="form-field">
+                                <label class="form-label" for="enquiry-email">Email</label>
+                                <input
+                                    class="form-input"
+                                    id="enquiry-email"
+                                    name="email"
+                                    type="email"
+                                    autocomplete="email"
+                                    autocapitalize="none"
+                                    autocorrect="off"
+                                    spellcheck="false"
+                                    required
+                                    data-error="enquiry-email-error"
+                                />
+                                <p class="form-error" id="enquiry-email-error">
+                                    <span class="util-visually-hidden">Error: </span>Enter an email address in the
+                                    format name@example.co.uk
+                                </p>
+                            </div>
+                            <div class="form-field">
+                                <label class="form-label" for="enquiry-phone">Phone number</label>
+                                <input
+                                    class="form-input"
+                                    id="enquiry-phone"
+                                    name="phone"
+                                    type="tel"
+                                    autocomplete="tel"
+                                    maxlength="12"
+                                    pattern="0\d{4} \d{6}"
+                                    required
+                                    data-error="enquiry-phone-error"
+                                />
+                                <p class="form-error" id="enquiry-phone-error">
+                                    <span class="util-visually-hidden">Error: </span>Enter your full phone number, 11
+                                    digits starting with 0
+                                </p>
+                            </div>
+                            <div class="form-field">
+                                <label class="form-label" for="enquiry-postcode">Full postcode</label>
+                                <input
+                                    class="form-input"
+                                    id="enquiry-postcode"
+                                    name="postcode"
+                                    autocomplete="postal-code"
+                                    autocapitalize="characters"
+                                    spellcheck="false"
+                                    maxlength="8"
+                                    pattern="[A-Z]{1,2}\d[A-Z\d]? \d[A-Z]{2}"
+                                    required
+                                    data-error="enquiry-postcode-error"
+                                />
+                                <p class="form-error" id="enquiry-postcode-error">
+                                    <span class="util-visually-hidden">Error: </span>Enter your full postcode, for
+                                    example NW1 6XE
+                                </p>
+                            </div>
+                            <div class="form-field">
+                                <label class="form-label" for="enquiry-cats">Number of cats</label>
+                                <input
+                                    class="form-input"
+                                    id="enquiry-cats"
+                                    name="cats"
+                                    type="number"
+                                    min="1"
+                                    max="99"
+                                    inputmode="numeric"
+                                    required
+                                    data-error="enquiry-cats-error"
+                                />
+                                <p class="form-error" id="enquiry-cats-error">
+                                    <span class="util-visually-hidden">Error: </span>Enter how many cats you have, from
+                                    1 to 99
+                                </p>
+                            </div>
+                            <div class="form-field form-field-wide">
+                                <label class="form-label" for="enquiry-visits">Visits per day</label>
+                                <input
+                                    class="form-input"
+                                    id="enquiry-visits"
+                                    name="visits_per_day"
+                                    type="number"
+                                    min="1"
+                                    max="3"
+                                    inputmode="numeric"
+                                    required
+                                    data-error="enquiry-visits-error"
+                                />
+                                <p class="form-error" id="enquiry-visits-error">
+                                    <span class="util-visually-hidden">Error: </span>Enter how many visits a day you'd
+                                    like, from 1 to 3
+                                </p>
+                            </div>
+                            <div class="form-field">
+                                <label class="form-label" for="enquiry-start">Start date</label>
+                                <input
+                                    class="form-input"
+                                    id="enquiry-start"
+                                    name="start_date"
+                                    type="date"
+                                    required
+                                    data-error="enquiry-start-error"
+                                />
+                                <p class="form-error" id="enquiry-start-error">
+                                    <span class="util-visually-hidden">Error: </span>Choose a start date from tomorrow
+                                    onwards
+                                </p>
+                            </div>
+                            <div class="form-field">
+                                <label class="form-label" for="enquiry-end">End date</label>
+                                <input
+                                    class="form-input"
+                                    id="enquiry-end"
+                                    name="end_date"
+                                    type="date"
+                                    required
+                                    data-error="enquiry-end-error"
+                                />
+                                <p class="form-error" id="enquiry-end-error">
+                                    <span class="util-visually-hidden">Error: </span>Choose an end date after the start
+                                    date
+                                </p>
+                            </div>
+
+                            <fieldset class="form-fieldset">
+                                <legend class="form-legend">Visit length</legend>
+                                <div class="form-choices">
+                                    <label class="form-choice">
+                                        <input
+                                            type="radio"
+                                            name="visit_length"
+                                            value="standard"
+                                            required
+                                            data-error="enquiry-length-error"
+                                        />
+                                        Standard, 20 to 25 minutes
+                                    </label>
+                                    <label class="form-choice">
+                                        <input
+                                            type="radio"
+                                            name="visit_length"
+                                            value="extended"
+                                            data-error="enquiry-length-error"
+                                        />
+                                        Extended, 40 to 45 minutes
+                                    </label>
+                                </div>
+                                <p class="form-error" id="enquiry-length-error">
+                                    <span class="util-visually-hidden">Error: </span>Choose a visit length
+                                </p>
+                            </fieldset>
+
+                            <fieldset class="form-fieldset">
+                                <legend class="form-legend">Preferred visit times</legend>
+                                <div class="form-choices form-choices-times">
+                                    <label class="form-choice">
+                                        <input
+                                            type="checkbox"
+                                            name="time_slots"
+                                            value="morning"
+                                            data-error="enquiry-times-error"
+                                        />
+                                        Morning
+                                    </label>
+                                    <label class="form-choice">
+                                        <input
+                                            type="checkbox"
+                                            name="time_slots"
+                                            value="afternoon"
+                                            data-error="enquiry-times-error"
+                                        />
+                                        Afternoon
+                                    </label>
+                                    <label class="form-choice">
+                                        <input
+                                            type="checkbox"
+                                            name="time_slots"
+                                            value="evening"
+                                            data-error="enquiry-times-error"
+                                        />
+                                        Evening
+                                    </label>
+                                    <label class="form-choice form-choice-centre">
+                                        <input
+                                            type="checkbox"
+                                            name="time_slots"
+                                            value="no_preference"
+                                            data-error="enquiry-times-error"
+                                        />
+                                        No preference
+                                    </label>
+                                </div>
+                                <p class="form-error" id="enquiry-times-error">
+                                    <span class="util-visually-hidden">Error: </span>Choose at least one time, or No
+                                    preference
+                                </p>
+                            </fieldset>
+
+                            <div class="form-field form-field-wide">
+                                <label class="form-label" for="enquiry-message">
+                                    About your cat <span class="form-optional">(optional)</span>
+                                </label>
+                                <span class="form-hint" id="enquiry-message-hint">
+                                    Their personality, routine, and any medication
+                                </span>
+                                <textarea
+                                    class="form-input form-textarea"
+                                    id="enquiry-message"
+                                    name="message"
+                                    rows="4"
+                                    maxlength="3000"
+                                    aria-describedby="enquiry-message-hint"
+                                ></textarea>
+                            </div>
+                            <div class="form-field form-field-wide">
+                                <label class="form-label" for="enquiry-source">How did you hear about us?</label>
+                                <input
+                                    class="form-input"
+                                    id="enquiry-source"
+                                    name="source"
+                                    maxlength="200"
+                                    required
+                                    data-error="enquiry-source-error"
+                                />
+                                <p class="form-error" id="enquiry-source-error">
+                                    <span class="util-visually-hidden">Error: </span>Tell us how you heard about us
+                                </p>
+                            </div>
+                            <!-- Spam trap: hidden from people, filled in by bots -->
+                            <div class="util-visually-hidden" aria-hidden="true">
+                                <label for="enquiry-website">Leave this empty</label>
+                                <input id="enquiry-website" name="website" tabindex="-1" autocomplete="off" />
+                            </div>
+                            <div class="form-actions">
+                                <button class="btn btn-primary btn-block" type="submit">Send enquiry</button>
+                                <p class="form-status" id="enquiry-status" role="alert"></p>
+                            </div>
+                        </form>
+
+                        <div class="form-thanks" id="enquiry-thanks" hidden>
+                            <h3 class="form-thanks-title" tabindex="-1">Thank you</h3>
+                            <p class="form-thanks-text">
+                                Your enquiry has reached me personally, and I'll be in touch shortly.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="foot-bar">
+            <div class="foot-layout layout-container">
+                <a class="foot-brand" href="home.html">
+                    <img class="foot-brand-logo" src="assets/logo.png" width="362" height="616" alt="" loading="lazy" />
+                    <span>The Cat Matchmaker</span>
+                </a>
+                <nav aria-label="Footer">
+                    <ul class="foot-links" role="list">
+                        <li><a class="foot-link" href="cat-owners.html" aria-current="page">For cat owners</a></li>
+                        <li><a class="foot-link" href="#prices">Prices</a></li>
+                        <li><a class="foot-link" href="cat-sitters.html">For cat sitters</a></li>
+                        <li>
+                            <a class="foot-link" href="https://www.catsandkittenssitter.co.uk"
+                                >Cats and Kittens Sitter</a
+                            >
+                        </li>
+                    </ul>
+                </nav>
+                <p class="foot-copyright-text">
+                    © 2026 The Cat Matchmaker, by Cats and Kittens Sitter. Vetted cat sitters across the UK.
+                </p>
+            </div>
+        </footer>
+    </body>
+</html>

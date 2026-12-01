@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '{\"hookSpecificOutput\":{\"hookEventName\":\"UserPromptSubmit\",\"additionalContext\":\"Project rule from CLAUDE.md: before any reply or UI or HTML or CSS or JS or visible text work, invoke these skills: modern-web-guidance:modern-web-guidance, unslop:unslop, caveman:caveman, humanizer:humanizer. Write all visible text in British English.\"}}'"
+          }
+        ]
+      }
+    ]
+  }
+}

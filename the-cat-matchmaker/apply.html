@@ -1,0 +1,1196 @@
+<!doctype html>
+<html lang="en-GB">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+        <title>Apply to Become a Cat Sitter | The Cat Matchmaker</title>
+        <meta
+            name="description"
+            content="Apply to join The Cat Matchmaker, a network of vetted local cat sitters across the UK."
+        />
+        <!-- Add once live: <link rel="canonical" href="https://YOUR-DOMAIN/apply"> -->
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Apply to Become a Cat Sitter | The Cat Matchmaker" />
+        <meta property="og:description" content="Apply to join a network of vetted local cat sitters across the UK." />
+        <meta name="theme-color" content="#f7f4ee" />
+        <link rel="icon" type="image/png" href="assets/favicon.png" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap"
+        />
+        <link rel="stylesheet" href="css/styles.css" />
+        <script type="module" src="js/main.js"></script>
+    </head>
+    <body>
+        <a class="nav-skip-link" href="#main">Skip to content</a>
+
+        <header class="nav-bar">
+            <div class="nav-inner layout-container">
+                <a class="nav-brand" href="home.html">
+                    <img class="nav-brand-logo" src="assets/logo.png" width="362" height="616" alt="" />
+                    <span class="nav-brand-text">
+                        <span class="nav-brand-name">The Cat Matchmaker</span>
+                        <span class="nav-brand-tagline">By Cats and Kittens Sitter</span>
+                    </span>
+                </a>
+                <a class="nav-back btn btn-secondary btn-small" href="https://catsandkittenssitter.co.uk"
+                    >Back to Cats and Kittens Sitter</a
+                >
+                <nav class="nav-menu" aria-label="Main">
+                    <button class="nav-menu-button" type="button" popovertarget="nav-links" aria-controls="nav-links">
+                        Menu
+                    </button>
+                    <div class="nav-panel" id="nav-links" popover="auto">
+                        <ul class="nav-links nav-links-pages" role="list">
+                            <li><a class="nav-link" href="cat-owners.html">For cat owners</a></li>
+                            <li><a class="nav-link" href="cat-sitters.html">For cat sitters</a></li>
+                            <li class="nav-links-back">
+                                <a class="nav-link" href="https://catsandkittenssitter.co.uk"
+                                    >Back to Cats and Kittens Sitter</a
+                                >
+                            </li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+        </header>
+
+        <main id="main">
+            <section class="section apply-section" aria-labelledby="apply-title">
+                <div class="layout-container">
+                    <h1 class="util-visually-hidden" id="apply-title">Apply to join The Cat Matchmaker</h1>
+                    <div class="form-panel apply-panel">
+                        <noscript>
+                            <p class="form-status">
+                                This form needs JavaScript to send your files. Please turn it on, or email
+                                catsandkittenssitter@gmail.com.
+                            </p>
+                        </noscript>
+                        <!-- Sends JSON, with the two files base64-encoded, to the Apps Script
+                             in apps-script/application-form.gs -->
+                        <form
+                            class="apply-form"
+                            action="https://script.google.com/macros/s/AKfycbzO8GmuM-hzrCnKz5jUO3YLXau73MgJ6lDtikYHgPc2YVjhkALvIltmVwgdwItc3ciw/exec"
+                            method="post"
+                            aria-labelledby="apply-title"
+                            data-apply-thanks="apply-thanks"
+                        >
+                            <p class="apply-progress" id="apply-progress" aria-live="polite" hidden>
+                                <span class="apply-progress-text">Question 1 of 17</span>
+                                <progress class="apply-progress-bar" max="17" value="1" aria-hidden="true"></progress>
+                            </p>
+                            <section class="apply-question" aria-labelledby="apply-q1">
+                                <h2 class="apply-question-title" id="apply-q1">
+                                    <span class="apply-question-number">1</span>
+                                    <span>What is your full name?</span>
+                                </h2>
+                                <div class="form-field">
+                                    <label class="form-label" for="apply-name">Full name</label>
+                                    <input
+                                        class="form-input"
+                                        id="apply-name"
+                                        name="full_name"
+                                        autocomplete="name"
+                                        maxlength="100"
+                                        required
+                                        data-error="apply-name-error"
+                                    />
+                                    <p class="form-error" id="apply-name-error">
+                                        <span class="util-visually-hidden">Error: </span>Enter your full name, first and
+                                        last
+                                    </p>
+                                </div>
+                            </section>
+                            <section class="apply-question" aria-labelledby="apply-q2">
+                                <h2 class="apply-question-title" id="apply-q2">
+                                    <span class="apply-question-number">2</span>
+                                    <span>What is your phone number?</span>
+                                </h2>
+                                <div class="form-field">
+                                    <label class="form-label" for="apply-phone">Phone number</label>
+                                    <span class="form-hint" id="apply-phone-hint">For example 07123 456789</span>
+                                    <div class="apply-phone">
+                                        <label class="util-visually-hidden" for="apply-phone-country"
+                                            >Country code</label
+                                        >
+                                        <!-- No name: js/main.js adds the code to the number it sends -->
+                                        <select
+                                            class="form-input apply-phone-country"
+                                            id="apply-phone-country"
+                                            autocomplete="tel-country-code"
+                                        >
+                                            <option value="+44" selected>United Kingdom (+44)</option>
+                                            <option value="+93">Afghanistan (+93)</option>
+                                            <option value="+355">Albania (+355)</option>
+                                            <option value="+213">Algeria (+213)</option>
+                                            <option value="+1684">American Samoa (+1 684)</option>
+                                            <option value="+376">Andorra (+376)</option>
+                                            <option value="+244">Angola (+244)</option>
+                                            <option value="+1264">Anguilla (+1 264)</option>
+                                            <option value="+1268">Antigua and Barbuda (+1 268)</option>
+                                            <option value="+54">Argentina (+54)</option>
+                                            <option value="+374">Armenia (+374)</option>
+                                            <option value="+297">Aruba (+297)</option>
+                                            <option value="+61">Australia (+61)</option>
+                                            <option value="+43">Austria (+43)</option>
+                                            <option value="+994">Azerbaijan (+994)</option>
+                                            <option value="+1242">Bahamas (+1 242)</option>
+                                            <option value="+973">Bahrain (+973)</option>
+                                            <option value="+880">Bangladesh (+880)</option>
+                                            <option value="+1246">Barbados (+1 246)</option>
+                                            <option value="+375">Belarus (+375)</option>
+                                            <option value="+32">Belgium (+32)</option>
+                                            <option value="+501">Belize (+501)</option>
+                                            <option value="+229">Benin (+229)</option>
+                                            <option value="+1441">Bermuda (+1 441)</option>
+                                            <option value="+975">Bhutan (+975)</option>
+                                            <option value="+591">Bolivia (+591)</option>
+                                            <option value="+387">Bosnia and Herzegovina (+387)</option>
+                                            <option value="+267">Botswana (+267)</option>
+                                            <option value="+55">Brazil (+55)</option>
+                                            <option value="+1284">British Virgin Islands (+1 284)</option>
+                                            <option value="+673">Brunei (+673)</option>
+                                            <option value="+359">Bulgaria (+359)</option>
+                                            <option value="+226">Burkina Faso (+226)</option>
+                                            <option value="+257">Burundi (+257)</option>
+                                            <option value="+855">Cambodia (+855)</option>
+                                            <option value="+237">Cameroon (+237)</option>
+                                            <option value="+1">Canada (+1)</option>
+                                            <option value="+238">Cape Verde (+238)</option>
+                                            <option value="+1345">Cayman Islands (+1 345)</option>
+                                            <option value="+236">Central African Republic (+236)</option>
+                                            <option value="+235">Chad (+235)</option>
+                                            <option value="+56">Chile (+56)</option>
+                                            <option value="+86">China (+86)</option>
+                                            <option value="+57">Colombia (+57)</option>
+                                            <option value="+269">Comoros (+269)</option>
+                                            <option value="+242">Congo (Republic) (+242)</option>
+                                            <option value="+243">Congo (DR) (+243)</option>
+                                            <option value="+682">Cook Islands (+682)</option>
+                                            <option value="+506">Costa Rica (+506)</option>
+                                            <option value="+225">Côte d&#39;Ivoire (+225)</option>
+                                            <option value="+385">Croatia (+385)</option>
+                                            <option value="+53">Cuba (+53)</option>
+                                            <option value="+599">Curaçao (+599)</option>
+                                            <option value="+357">Cyprus (+357)</option>
+                                            <option value="+420">Czechia (+420)</option>
+                                            <option value="+45">Denmark (+45)</option>
+                                            <option value="+253">Djibouti (+253)</option>
+                                            <option value="+1767">Dominica (+1 767)</option>
+                                            <option value="+1809">Dominican Republic (+1 809)</option>
+                                            <option value="+593">Ecuador (+593)</option>
+                                            <option value="+20">Egypt (+20)</option>
+                                            <option value="+503">El Salvador (+503)</option>
+                                            <option value="+240">Equatorial Guinea (+240)</option>
+                                            <option value="+291">Eritrea (+291)</option>
+                                            <option value="+372">Estonia (+372)</option>
+                                            <option value="+268">Eswatini (+268)</option>
+                                            <option value="+251">Ethiopia (+251)</option>
+                                            <option value="+500">Falkland Islands (+500)</option>
+                                            <option value="+298">Faroe Islands (+298)</option>
+                                            <option value="+679">Fiji (+679)</option>
+                                            <option value="+358">Finland (+358)</option>
+                                            <option value="+33">France (+33)</option>
+                                            <option value="+594">French Guiana (+594)</option>
+                                            <option value="+689">French Polynesia (+689)</option>
+                                            <option value="+241">Gabon (+241)</option>
+                                            <option value="+220">Gambia (+220)</option>
+                                            <option value="+995">Georgia (+995)</option>
+                                            <option value="+49">Germany (+49)</option>
+                                            <option value="+233">Ghana (+233)</option>
+                                            <option value="+350">Gibraltar (+350)</option>
+                                            <option value="+30">Greece (+30)</option>
+                                            <option value="+299">Greenland (+299)</option>
+                                            <option value="+1473">Grenada (+1 473)</option>
+                                            <option value="+590">Guadeloupe (+590)</option>
+                                            <option value="+1671">Guam (+1 671)</option>
+                                            <option value="+502">Guatemala (+502)</option>
+                                            <option value="+44">Guernsey (+44)</option>
+                                            <option value="+224">Guinea (+224)</option>
+                                            <option value="+245">Guinea-Bissau (+245)</option>
+                                            <option value="+592">Guyana (+592)</option>
+                                            <option value="+509">Haiti (+509)</option>
+                                            <option value="+504">Honduras (+504)</option>
+                                            <option value="+852">Hong Kong (+852)</option>
+                                            <option value="+36">Hungary (+36)</option>
+                                            <option value="+354">Iceland (+354)</option>
+                                            <option value="+91">India (+91)</option>
+                                            <option value="+62">Indonesia (+62)</option>
+                                            <option value="+98">Iran (+98)</option>
+                                            <option value="+964">Iraq (+964)</option>
+                                            <option value="+353">Ireland (+353)</option>
+                                            <option value="+44">Isle of Man (+44)</option>
+                                            <option value="+972">Israel (+972)</option>
+                                            <option value="+39">Italy (+39)</option>
+                                            <option value="+1876">Jamaica (+1 876)</option>
+                                            <option value="+81">Japan (+81)</option>
+                                            <option value="+44">Jersey (+44)</option>
+                                            <option value="+962">Jordan (+962)</option>
+                                            <option value="+7">Kazakhstan (+7)</option>
+                                            <option value="+254">Kenya (+254)</option>
+                                            <option value="+686">Kiribati (+686)</option>
+                                            <option value="+383">Kosovo (+383)</option>
+                                            <option value="+965">Kuwait (+965)</option>
+                                            <option value="+996">Kyrgyzstan (+996)</option>
+                                            <option value="+856">Laos (+856)</option>
+                                            <option value="+371">Latvia (+371)</option>
+                                            <option value="+961">Lebanon (+961)</option>
+                                            <option value="+266">Lesotho (+266)</option>
+                                            <option value="+231">Liberia (+231)</option>
+                                            <option value="+218">Libya (+218)</option>
+                                            <option value="+423">Liechtenstein (+423)</option>
+                                            <option value="+370">Lithuania (+370)</option>
+                                            <option value="+352">Luxembourg (+352)</option>
+                                            <option value="+853">Macao (+853)</option>
+                                            <option value="+261">Madagascar (+261)</option>
+                                            <option value="+265">Malawi (+265)</option>
+                                            <option value="+60">Malaysia (+60)</option>
+                                            <option value="+960">Maldives (+960)</option>
+                                            <option value="+223">Mali (+223)</option>
+                                            <option value="+356">Malta (+356)</option>
+                                            <option value="+692">Marshall Islands (+692)</option>
+                                            <option value="+596">Martinique (+596)</option>
+                                            <option value="+222">Mauritania (+222)</option>
+                                            <option value="+230">Mauritius (+230)</option>
+                                            <option value="+52">Mexico (+52)</option>
+                                            <option value="+691">Micronesia (+691)</option>
+                                            <option value="+373">Moldova (+373)</option>
+                                            <option value="+377">Monaco (+377)</option>
+                                            <option value="+976">Mongolia (+976)</option>
+                                            <option value="+382">Montenegro (+382)</option>
+                                            <option value="+1664">Montserrat (+1 664)</option>
+                                            <option value="+212">Morocco (+212)</option>
+                                            <option value="+258">Mozambique (+258)</option>
+                                            <option value="+95">Myanmar (+95)</option>
+                                            <option value="+264">Namibia (+264)</option>
+                                            <option value="+674">Nauru (+674)</option>
+                                            <option value="+977">Nepal (+977)</option>
+                                            <option value="+31">Netherlands (+31)</option>
+                                            <option value="+687">New Caledonia (+687)</option>
+                                            <option value="+64">New Zealand (+64)</option>
+                                            <option value="+505">Nicaragua (+505)</option>
+                                            <option value="+227">Niger (+227)</option>
+                                            <option value="+234">Nigeria (+234)</option>
+                                            <option value="+850">North Korea (+850)</option>
+                                            <option value="+389">North Macedonia (+389)</option>
+                                            <option value="+1670">Northern Mariana Islands (+1 670)</option>
+                                            <option value="+47">Norway (+47)</option>
+                                            <option value="+968">Oman (+968)</option>
+                                            <option value="+92">Pakistan (+92)</option>
+                                            <option value="+680">Palau (+680)</option>
+                                            <option value="+970">Palestine (+970)</option>
+                                            <option value="+507">Panama (+507)</option>
+                                            <option value="+675">Papua New Guinea (+675)</option>
+                                            <option value="+595">Paraguay (+595)</option>
+                                            <option value="+51">Peru (+51)</option>
+                                            <option value="+63">Philippines (+63)</option>
+                                            <option value="+48">Poland (+48)</option>
+                                            <option value="+351">Portugal (+351)</option>
+                                            <option value="+1787">Puerto Rico (+1 787)</option>
+                                            <option value="+974">Qatar (+974)</option>
+                                            <option value="+262">Réunion (+262)</option>
+                                            <option value="+40">Romania (+40)</option>
+                                            <option value="+7">Russia (+7)</option>
+                                            <option value="+250">Rwanda (+250)</option>
+                                            <option value="+1869">Saint Kitts and Nevis (+1 869)</option>
+                                            <option value="+1758">Saint Lucia (+1 758)</option>
+                                            <option value="+1784">Saint Vincent and the Grenadines (+1 784)</option>
+                                            <option value="+685">Samoa (+685)</option>
+                                            <option value="+378">San Marino (+378)</option>
+                                            <option value="+239">São Tomé and Príncipe (+239)</option>
+                                            <option value="+966">Saudi Arabia (+966)</option>
+                                            <option value="+221">Senegal (+221)</option>
+                                            <option value="+381">Serbia (+381)</option>
+                                            <option value="+248">Seychelles (+248)</option>
+                                            <option value="+232">Sierra Leone (+232)</option>
+                                            <option value="+65">Singapore (+65)</option>
+                                            <option value="+1721">Sint Maarten (+1 721)</option>
+                                            <option value="+421">Slovakia (+421)</option>
+                                            <option value="+386">Slovenia (+386)</option>
+                                            <option value="+677">Solomon Islands (+677)</option>
+                                            <option value="+252">Somalia (+252)</option>
+                                            <option value="+27">South Africa (+27)</option>
+                                            <option value="+82">South Korea (+82)</option>
+                                            <option value="+211">South Sudan (+211)</option>
+                                            <option value="+34">Spain (+34)</option>
+                                            <option value="+94">Sri Lanka (+94)</option>
+                                            <option value="+249">Sudan (+249)</option>
+                                            <option value="+597">Suriname (+597)</option>
+                                            <option value="+46">Sweden (+46)</option>
+                                            <option value="+41">Switzerland (+41)</option>
+                                            <option value="+963">Syria (+963)</option>
+                                            <option value="+886">Taiwan (+886)</option>
+                                            <option value="+992">Tajikistan (+992)</option>
+                                            <option value="+255">Tanzania (+255)</option>
+                                            <option value="+66">Thailand (+66)</option>
+                                            <option value="+670">Timor-Leste (+670)</option>
+                                            <option value="+228">Togo (+228)</option>
+                                            <option value="+676">Tonga (+676)</option>
+                                            <option value="+1868">Trinidad and Tobago (+1 868)</option>
+                                            <option value="+216">Tunisia (+216)</option>
+                                            <option value="+90">Turkey (+90)</option>
+                                            <option value="+993">Turkmenistan (+993)</option>
+                                            <option value="+1649">Turks and Caicos Islands (+1 649)</option>
+                                            <option value="+688">Tuvalu (+688)</option>
+                                            <option value="+256">Uganda (+256)</option>
+                                            <option value="+380">Ukraine (+380)</option>
+                                            <option value="+971">United Arab Emirates (+971)</option>
+                                            <option value="+1">United States (+1)</option>
+                                            <option value="+598">Uruguay (+598)</option>
+                                            <option value="+1340">US Virgin Islands (+1 340)</option>
+                                            <option value="+998">Uzbekistan (+998)</option>
+                                            <option value="+678">Vanuatu (+678)</option>
+                                            <option value="+379">Vatican City (+379)</option>
+                                            <option value="+58">Venezuela (+58)</option>
+                                            <option value="+84">Vietnam (+84)</option>
+                                            <option value="+967">Yemen (+967)</option>
+                                            <option value="+260">Zambia (+260)</option>
+                                            <option value="+263">Zimbabwe (+263)</option>
+                                        </select>
+                                        <input
+                                            class="form-input"
+                                            id="apply-phone"
+                                            name="phone"
+                                            type="tel"
+                                            autocomplete="tel-national"
+                                            maxlength="12"
+                                            pattern="0\d{4} \d{6}"
+                                            required
+                                            data-error="apply-phone-error"
+                                            aria-describedby="apply-phone-hint"
+                                        />
+                                    </div>
+                                    <p class="form-error" id="apply-phone-error">
+                                        <span class="util-visually-hidden">Error: </span>Enter your full phone number,
+                                        11 digits starting with 0
+                                    </p>
+                                </div>
+                            </section>
+                            <section class="apply-question" aria-labelledby="apply-q3">
+                                <h2 class="apply-question-title" id="apply-q3">
+                                    <span class="apply-question-number">3</span>
+                                    <span>What is your email address?</span>
+                                </h2>
+                                <div class="form-field">
+                                    <label class="form-label" for="apply-email">Email address</label>
+                                    <input
+                                        class="form-input"
+                                        id="apply-email"
+                                        name="email"
+                                        type="email"
+                                        autocomplete="email"
+                                        autocapitalize="none"
+                                        autocorrect="off"
+                                        spellcheck="false"
+                                        pattern="[^\s@]+@[^\s@]+\.[^\s@]{2,}"
+                                        required
+                                        data-error="apply-email-error"
+                                    />
+                                    <p class="form-error" id="apply-email-error">
+                                        <span class="util-visually-hidden">Error: </span>Enter an email address in the
+                                        format name@example.co.uk
+                                    </p>
+                                </div>
+                            </section>
+                            <section class="apply-question" aria-labelledby="apply-q4">
+                                <h2 class="apply-question-title" id="apply-q4">
+                                    <span class="apply-question-number">4</span>
+                                    <span>What is your date of birth?</span>
+                                </h2>
+                                <div class="form-field">
+                                    <label class="form-label" for="apply-dob">Date of birth</label>
+                                    <span class="form-hint" id="apply-dob-hint">You must be 18 or over to apply.</span>
+                                    <input
+                                        class="form-input"
+                                        id="apply-dob"
+                                        name="date_of_birth"
+                                        inputmode="numeric"
+                                        autocomplete="bday"
+                                        placeholder="DD/MM/YYYY"
+                                        maxlength="10"
+                                        pattern="\d{2}/\d{2}/\d{4}"
+                                        required
+                                        data-error="apply-dob-error"
+                                        aria-describedby="apply-dob-hint"
+                                    />
+                                    <p class="form-error" id="apply-dob-error">
+                                        <span class="util-visually-hidden">Error: </span>Enter a real date as
+                                        DD/MM/YYYY. You must be 18 or over
+                                    </p>
+                                </div>
+                            </section>
+                            <section class="apply-question" aria-labelledby="apply-q5">
+                                <h2 class="apply-question-title" id="apply-q5">
+                                    <span class="apply-question-number">5</span>
+                                    <span>What is your full UK address?</span>
+                                </h2>
+                                <div class="apply-fields">
+                                    <div class="form-field">
+                                        <label class="form-label" for="apply-address-1">Address line 1</label>
+                                        <input
+                                            class="form-input"
+                                            id="apply-address-1"
+                                            name="address_line_1"
+                                            autocomplete="address-line1"
+                                            maxlength="120"
+                                            required
+                                            data-error="apply-address-1-error"
+                                        />
+                                        <p class="form-error" id="apply-address-1-error">
+                                            <span class="util-visually-hidden">Error: </span>Enter the first line of
+                                            your address
+                                        </p>
+                                    </div>
+                                    <div class="form-field">
+                                        <label class="form-label" for="apply-address-2"
+                                            >Address line 2 <span class="form-optional">(optional)</span></label
+                                        >
+                                        <input
+                                            class="form-input"
+                                            id="apply-address-2"
+                                            name="address_line_2"
+                                            autocomplete="address-line2"
+                                            maxlength="120"
+                                        />
+                                    </div>
+                                    <div class="form-field">
+                                        <label class="form-label" for="apply-city">Town or city</label>
+                                        <input
+                                            class="form-input"
+                                            id="apply-city"
+                                            name="town_city"
+                                            autocomplete="address-level2"
+                                            maxlength="80"
+                                            required
+                                            data-error="apply-city-error"
+                                        />
+                                        <p class="form-error" id="apply-city-error">
+                                            <span class="util-visually-hidden">Error: </span>Enter your town or city
+                                        </p>
+                                    </div>
+                                    <div class="form-field">
+                                        <label class="form-label" for="apply-postcode">Postcode</label>
+                                        <input
+                                            class="form-input"
+                                            id="apply-postcode"
+                                            name="postcode"
+                                            autocomplete="postal-code"
+                                            autocapitalize="characters"
+                                            spellcheck="false"
+                                            maxlength="8"
+                                            pattern="[A-Z]{1,2}\d[A-Z\d]? \d[A-Z]{2}"
+                                            required
+                                            data-error="apply-postcode-error"
+                                        />
+                                        <p class="form-error" id="apply-postcode-error">
+                                            <span class="util-visually-hidden">Error: </span>Enter your full postcode,
+                                            for example E14 5DL
+                                        </p>
+                                    </div>
+                                </div>
+                            </section>
+                            <section class="apply-question" aria-labelledby="apply-q6">
+                                <h2 class="apply-question-title" id="apply-q6">
+                                    <span class="apply-question-number">6</span>
+                                    <span>Do you have permission to work in the UK?</span>
+                                </h2>
+                                <fieldset class="form-fieldset" aria-labelledby="apply-q6">
+                                    <div class="form-choices apply-yes-no">
+                                        <label class="form-choice">
+                                            <input
+                                                type="radio"
+                                                name="uk_work_permission"
+                                                value="Yes"
+                                                required
+                                                data-error="apply-work-error"
+                                            />
+                                            Yes
+                                        </label>
+                                        <label class="form-choice">
+                                            <input
+                                                type="radio"
+                                                name="uk_work_permission"
+                                                value="No"
+                                                data-error="apply-work-error"
+                                            />
+                                            No
+                                        </label>
+                                    </div>
+                                    <p class="form-error" id="apply-work-error">
+                                        <span class="util-visually-hidden">Error: </span>Choose Yes or No
+                                    </p>
+                                </fieldset>
+                            </section>
+                            <section class="apply-question" aria-labelledby="apply-q7">
+                                <h2 class="apply-question-title" id="apply-q7">
+                                    <span class="apply-question-number">7</span>
+                                    <span>Upload proof of ID</span>
+                                </h2>
+                                <div class="form-field">
+                                    <label class="form-label" for="apply-id"
+                                        >Valid UK driving licence or passport</label
+                                    >
+                                    <span class="form-hint" id="apply-id-hint"
+                                        >PDF, JPG, JPEG, PNG, or WEBP, up to 10 MB</span
+                                    >
+                                    <input
+                                        class="form-input form-file"
+                                        id="apply-id"
+                                        name="proof_of_id"
+                                        type="file"
+                                        accept=".pdf,.jpg,.jpeg,.png,.webp"
+                                        required
+                                        data-error="apply-id-error"
+                                        aria-describedby="apply-id-hint"
+                                    />
+                                    <p class="form-error" id="apply-id-error">
+                                        <span class="util-visually-hidden">Error: </span>Choose a PDF, JPG, PNG or WEBP
+                                        file under 10 MB
+                                    </p>
+                                </div>
+                            </section>
+                            <section class="apply-question" aria-labelledby="apply-q8">
+                                <h2 class="apply-question-title" id="apply-q8">
+                                    <span class="apply-question-number">8</span>
+                                    <span>Are you currently already employed?</span>
+                                </h2>
+                                <fieldset class="form-fieldset" aria-labelledby="apply-q8">
+                                    <div class="form-choices apply-yes-no">
+                                        <label class="form-choice">
+                                            <input
+                                                type="radio"
+                                                name="currently_employed"
+                                                value="Yes"
+                                                required
+                                                data-error="apply-employed-error"
+                                            />
+                                            Yes
+                                        </label>
+                                        <label class="form-choice">
+                                            <input
+                                                type="radio"
+                                                name="currently_employed"
+                                                value="No"
+                                                data-error="apply-employed-error"
+                                            />
+                                            No
+                                        </label>
+                                    </div>
+                                    <p class="form-error" id="apply-employed-error">
+                                        <span class="util-visually-hidden">Error: </span>Choose Yes or No
+                                    </p>
+                                </fieldset>
+                            </section>
+                            <section class="apply-question" aria-labelledby="apply-q9">
+                                <h2 class="apply-question-title" id="apply-q9">
+                                    <span class="apply-question-number">9</span>
+                                    <span>What is your availability?</span>
+                                </h2>
+                                <fieldset
+                                    class="form-fieldset"
+                                    aria-labelledby="apply-q9"
+                                    aria-describedby="apply-availability-hint"
+                                >
+                                    <p class="form-hint" id="apply-availability-hint">
+                                        Tick every slot that applies across the week, or describe your availability
+                                        below.
+                                    </p>
+                                    <div class="apply-table-wrap">
+                                        <table class="apply-availability">
+                                            <thead>
+                                                <tr>
+                                                    <td></td>
+                                                    <th scope="col">Mon</th>
+                                                    <th scope="col">Tue</th>
+                                                    <th scope="col">Wed</th>
+                                                    <th scope="col">Thu</th>
+                                                    <th scope="col">Fri</th>
+                                                    <th scope="col">Sat</th>
+                                                    <th scope="col">Sun</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <th scope="row">Morning</th>
+                                                    <td>
+                                                        <input
+                                                            type="checkbox"
+                                                            name="availability"
+                                                            value="Mon-Morning"
+                                                            aria-label="Monday morning"
+                                                            data-error="apply-availability-error"
+                                                        />
+                                                    </td>
+                                                    <td>
+                                                        <input
+                                                            type="checkbox"
+                                                            name="availability"
+                                                            value="Tue-Morning"
+                                                            aria-label="Tuesday morning"
+                                                            data-error="apply-availability-error"
+                                                        />
+                                                    </td>
+                                                    <td>
+                                                        <input
+                                                            type="checkbox"
+                                                            name="availability"
+                                                            value="Wed-Morning"
+                                                            aria-label="Wednesday morning"
+                                                            data-error="apply-availability-error"
+                                                        />
+                                                    </td>
+                                                    <td>
+                                                        <input
+                                                            type="checkbox"
+                                                            name="availability"
+                                                            value="Thu-Morning"
+                                                            aria-label="Thursday morning"
+                                                            data-error="apply-availability-error"
+                                                        />
+                                                    </td>
+                                                    <td>
+                                                        <input
+                                                            type="checkbox"
+                                                            name="availability"
+                                                            value="Fri-Morning"
+                                                            aria-label="Friday morning"
+                                                            data-error="apply-availability-error"
+                                                        />
+                                                    </td>
+                                                    <td>
+                                                        <input
+                                                            type="checkbox"
+                                                            name="availability"
+                                                            value="Sat-Morning"
+                                                            aria-label="Saturday morning"
+                                                            data-error="apply-availability-error"
+                                                        />
+                                                    </td>
+                                                    <td>
+                                                        <input
+                                                            type="checkbox"
+                                                            name="availability"
+                                                            value="Sun-Morning"
+                                                            aria-label="Sunday morning"
+                                                            data-error="apply-availability-error"
+                                                        />
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <th scope="row">Afternoon</th>
+                                                    <td>
+                                                        <input
+                                                            type="checkbox"
+                                                            name="availability"
+                                                            value="Mon-Afternoon"
+                                                            aria-label="Monday afternoon"
+                                                            data-error="apply-availability-error"
+                                                        />
+                                                    </td>
+                                                    <td>
+                                                        <input
+                                                            type="checkbox"
+                                                            name="availability"
+                                                            value="Tue-Afternoon"
+                                                            aria-label="Tuesday afternoon"
+                                                            data-error="apply-availability-error"
+                                                        />
+                                                    </td>
+                                                    <td>
+                                                        <input
+                                                            type="checkbox"
+                                                            name="availability"
+                                                            value="Wed-Afternoon"
+                                                            aria-label="Wednesday afternoon"
+                                                            data-error="apply-availability-error"
+                                                        />
+                                                    </td>
+                                                    <td>
+                                                        <input
+                                                            type="checkbox"
+                                                            name="availability"
+                                                            value="Thu-Afternoon"
+                                                            aria-label="Thursday afternoon"
+                                                            data-error="apply-availability-error"
+                                                        />
+                                                    </td>
+                                                    <td>
+                                                        <input
+                                                            type="checkbox"
+                                                            name="availability"
+                                                            value="Fri-Afternoon"
+                                                            aria-label="Friday afternoon"
+                                                            data-error="apply-availability-error"
+                                                        />
+                                                    </td>
+                                                    <td>
+                                                        <input
+                                                            type="checkbox"
+                                                            name="availability"
+                                                            value="Sat-Afternoon"
+                                                            aria-label="Saturday afternoon"
+                                                            data-error="apply-availability-error"
+                                                        />
+                                                    </td>
+                                                    <td>
+                                                        <input
+                                                            type="checkbox"
+                                                            name="availability"
+                                                            value="Sun-Afternoon"
+                                                            aria-label="Sunday afternoon"
+                                                            data-error="apply-availability-error"
+                                                        />
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <th scope="row">Evening</th>
+                                                    <td>
+                                                        <input
+                                                            type="checkbox"
+                                                            name="availability"
+                                                            value="Mon-Evening"
+                                                            aria-label="Monday evening"
+                                                            data-error="apply-availability-error"
+                                                        />
+                                                    </td>
+                                                    <td>
+                                                        <input
+                                                            type="checkbox"
+                                                            name="availability"
+                                                            value="Tue-Evening"
+                                                            aria-label="Tuesday evening"
+                                                            data-error="apply-availability-error"
+                                                        />
+                                                    </td>
+                                                    <td>
+                                                        <input
+                                                            type="checkbox"
+                                                            name="availability"
+                                                            value="Wed-Evening"
+                                                            aria-label="Wednesday evening"
+                                                            data-error="apply-availability-error"
+                                                        />
+                                                    </td>
+                                                    <td>
+                                                        <input
+                                                            type="checkbox"
+                                                            name="availability"
+                                                            value="Thu-Evening"
+                                                            aria-label="Thursday evening"
+                                                            data-error="apply-availability-error"
+                                                        />
+                                                    </td>
+                                                    <td>
+                                                        <input
+                                                            type="checkbox"
+                                                            name="availability"
+                                                            value="Fri-Evening"
+                                                            aria-label="Friday evening"
+                                                            data-error="apply-availability-error"
+                                                        />
+                                                    </td>
+                                                    <td>
+                                                        <input
+                                                            type="checkbox"
+                                                            name="availability"
+                                                            value="Sat-Evening"
+                                                            aria-label="Saturday evening"
+                                                            data-error="apply-availability-error"
+                                                        />
+                                                    </td>
+                                                    <td>
+                                                        <input
+                                                            type="checkbox"
+                                                            name="availability"
+                                                            value="Sun-Evening"
+                                                            aria-label="Sunday evening"
+                                                            data-error="apply-availability-error"
+                                                        />
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                    <p class="form-error" id="apply-availability-error">
+                                        <span class="util-visually-hidden">Error: </span>Tick at least one slot, or
+                                        describe your availability below
+                                    </p>
+                                </fieldset>
+                                <div class="form-field">
+                                    <label class="form-label" for="apply-availability-other"
+                                        >Other availability <span class="form-optional">(optional)</span></label
+                                    >
+                                    <span class="form-hint" id="apply-availability-other-hint"
+                                        >Specific times, shift patterns or anything else about when you can work</span
+                                    >
+                                    <textarea
+                                        class="form-input form-textarea"
+                                        id="apply-availability-other"
+                                        name="availability_other"
+                                        rows="5"
+                                        maxlength="2000"
+                                        data-error="apply-availability-error"
+                                        aria-describedby="apply-availability-other-hint"
+                                    ></textarea>
+                                </div>
+                            </section>
+                            <section class="apply-question" aria-labelledby="apply-q10">
+                                <h2 class="apply-question-title" id="apply-q10">
+                                    <span class="apply-question-number">10</span>
+                                    <span>When are you available to start?</span>
+                                </h2>
+                                <fieldset class="form-fieldset" aria-labelledby="apply-q10">
+                                    <div class="form-choices apply-yes-no">
+                                        <label class="form-choice">
+                                            <input type="radio" name="start_date_mode" value="single" checked />
+                                            Single date
+                                        </label>
+                                        <label class="form-choice">
+                                            <input type="radio" name="start_date_mode" value="range" />
+                                            Date range
+                                        </label>
+                                    </div>
+                                </fieldset>
+                                <div class="apply-fields">
+                                    <div class="form-field">
+                                        <label class="form-label" for="apply-start">Earliest start date</label>
+                                        <input
+                                            class="form-input"
+                                            id="apply-start"
+                                            name="available_start_date"
+                                            inputmode="numeric"
+                                            placeholder="DD/MM/YYYY"
+                                            maxlength="10"
+                                            pattern="\d{2}/\d{2}/\d{4}"
+                                            required
+                                            data-error="apply-start-error"
+                                        />
+                                        <p class="form-error" id="apply-start-error">
+                                            <span class="util-visually-hidden">Error: </span>Enter a date after today as
+                                            DD/MM/YYYY
+                                        </p>
+                                    </div>
+                                    <div class="form-field" id="apply-end-field" hidden>
+                                        <label class="form-label" for="apply-end">Latest start date</label>
+                                        <input
+                                            class="form-input"
+                                            id="apply-end"
+                                            name="available_end_date"
+                                            inputmode="numeric"
+                                            placeholder="DD/MM/YYYY"
+                                            maxlength="10"
+                                            pattern="\d{2}/\d{2}/\d{4}"
+                                            data-error="apply-end-error"
+                                        />
+                                        <p class="form-error" id="apply-end-error">
+                                            <span class="util-visually-hidden">Error: </span>Enter a date after your
+                                            earliest start date, as DD/MM/YYYY
+                                        </p>
+                                    </div>
+                                </div>
+                            </section>
+                            <section class="apply-question" aria-labelledby="apply-q11">
+                                <h2 class="apply-question-title" id="apply-q11">
+                                    <span class="apply-question-number">11</span>
+                                    <span>What travel radius (in miles) or local areas can you cover?</span>
+                                </h2>
+                                <div class="form-field">
+                                    <label class="form-label" for="apply-radius">Travel radius or areas covered</label>
+                                    <span class="form-hint" id="apply-radius-hint"
+                                        >A radius is the straight-line distance from your home in any direction. For
+                                        example, up to 5 miles, or East London (E14, E3, E1)</span
+                                    >
+                                    <input
+                                        class="form-input"
+                                        id="apply-radius"
+                                        name="travel_radius_or_areas"
+                                        maxlength="200"
+                                        required
+                                        data-error="apply-radius-error"
+                                        aria-describedby="apply-radius-hint"
+                                    />
+                                    <p class="form-error" id="apply-radius-error">
+                                        <span class="util-visually-hidden">Error: </span>Enter how far you can travel,
+                                        or the areas you cover
+                                    </p>
+                                </div>
+                            </section>
+                            <section class="apply-question" aria-labelledby="apply-q12">
+                                <h2 class="apply-question-title" id="apply-q12">
+                                    <span class="apply-question-number">12</span>
+                                    <span
+                                        >Attach your CV
+                                        <span class="apply-question-note">even if it's not cat-related</span></span
+                                    >
+                                </h2>
+                                <div class="form-field">
+                                    <label class="form-label" for="apply-cv">CV document</label>
+                                    <span class="form-hint" id="apply-cv-hint"
+                                        >PDF, DOCX, DOC, ODT, RTF, TXT, or PAGES, up to 10 MB</span
+                                    >
+                                    <input
+                                        class="form-input form-file"
+                                        id="apply-cv"
+                                        name="cv_file"
+                                        type="file"
+                                        accept=".pdf,.doc,.docx,.odt,.rtf,.txt,.pages"
+                                        required
+                                        data-error="apply-cv-error"
+                                        aria-describedby="apply-cv-hint"
+                                    />
+                                    <p class="form-error" id="apply-cv-error">
+                                        <span class="util-visually-hidden">Error: </span>Choose a PDF, DOCX, DOC, ODT,
+                                        RTF, TXT, or PAGES file under 10 MB
+                                    </p>
+                                </div>
+                                <div class="form-field">
+                                    <label class="form-label" for="apply-supporting"
+                                        >Supporting documents <span class="form-optional">(optional)</span></label
+                                    >
+                                    <span class="form-hint" id="apply-supporting-hint"
+                                        >i.e. cover letter. Up to 3 files, 10 MB each</span
+                                    >
+                                    <input
+                                        class="form-input form-file"
+                                        id="apply-supporting"
+                                        name="supporting_files"
+                                        type="file"
+                                        multiple
+                                        accept=".pdf,.doc,.docx,.odt,.rtf,.txt,.pages"
+                                        data-error="apply-supporting-error"
+                                        aria-describedby="apply-supporting-hint"
+                                    />
+                                    <p class="form-error" id="apply-supporting-error">
+                                        <span class="util-visually-hidden">Error: </span>Choose up to 3 files, each a
+                                        PDF, DOCX, DOC, ODT, RTF, TXT, or PAGES file under 10 MB
+                                    </p>
+                                </div>
+                            </section>
+                            <section class="apply-question" aria-labelledby="apply-q13">
+                                <h2 class="apply-question-title" id="apply-q13">
+                                    <span class="apply-question-number">13</span>
+                                    <span>What is your experience looking after cats?</span>
+                                </h2>
+                                <div class="form-field">
+                                    <label class="form-label" for="apply-experience">Your cat care experience</label>
+                                    <span class="form-hint" id="apply-experience-hint"
+                                        >Have you had a cat, or looked after a friend's or family member's? How many
+                                        cats have you been around, and for how long? How comfortable are you with cats,
+                                        and have you ever given a cat medication?</span
+                                    >
+                                    <textarea
+                                        class="form-input form-textarea"
+                                        id="apply-experience"
+                                        name="cat_experience"
+                                        rows="5"
+                                        maxlength="5000"
+                                        required
+                                        data-error="apply-experience-error"
+                                        aria-describedby="apply-experience-hint"
+                                    ></textarea>
+                                    <p class="form-error" id="apply-experience-error">
+                                        <span class="util-visually-hidden">Error: </span>Tell us about your experience
+                                        with cats
+                                    </p>
+                                </div>
+                                <p class="apply-nudge" id="apply-experience-nudge" hidden>
+                                    Please write in more detail. Fuller examples help us match you with the right cats.
+                                </p>
+                            </section>
+                            <section class="apply-question" aria-labelledby="apply-q14">
+                                <h2 class="apply-question-title" id="apply-q14">
+                                    <span class="apply-question-number">14</span>
+                                    <span>Are you willing to do or supply a basic DBS check?</span>
+                                </h2>
+                                <fieldset class="form-fieldset" aria-labelledby="apply-q14">
+                                    <p class="form-hint">You need to agree to a basic DBS check to join the network.</p>
+                                    <div class="form-choices apply-yes-no">
+                                        <label class="form-choice">
+                                            <input
+                                                type="radio"
+                                                name="dbs_check_consent"
+                                                value="Yes"
+                                                required
+                                                data-error="apply-dbs-error"
+                                            />
+                                            Yes
+                                        </label>
+                                        <label class="form-choice">
+                                            <input
+                                                type="radio"
+                                                name="dbs_check_consent"
+                                                value="No"
+                                                data-error="apply-dbs-error"
+                                            />
+                                            No
+                                        </label>
+                                    </div>
+                                    <p class="form-error" id="apply-dbs-error">
+                                        <span class="util-visually-hidden">Error: </span>Choose Yes or No
+                                    </p>
+                                </fieldset>
+                            </section>
+                            <section class="apply-question" aria-labelledby="apply-q15">
+                                <h2 class="apply-question-title" id="apply-q15">
+                                    <span class="apply-question-number">15</span>
+                                    <span
+                                        >Why do you want to be part of The Cat Matchmaker instead of starting your own
+                                        cat-sitting business?</span
+                                    >
+                                </h2>
+                                <div class="form-field">
+                                    <label class="form-label" for="apply-why">Your motivation</label>
+                                    <textarea
+                                        class="form-input form-textarea"
+                                        id="apply-why"
+                                        name="why_join_matchmaker"
+                                        rows="5"
+                                        maxlength="5000"
+                                        required
+                                        data-error="apply-why-error"
+                                    ></textarea>
+                                    <p class="form-error" id="apply-why-error">
+                                        <span class="util-visually-hidden">Error: </span>Tell us why you'd like to join
+                                    </p>
+                                </div>
+                                <p class="apply-nudge" id="apply-why-nudge" hidden>
+                                    Please write in more detail. We'd love to hear what draws you to the team.
+                                </p>
+                            </section>
+                            <section class="apply-question" aria-labelledby="apply-q16">
+                                <h2 class="apply-question-title" id="apply-q16">
+                                    <span class="apply-question-number">16</span>
+                                    <span>References</span>
+                                </h2>
+                                <p class="form-hint">
+                                    Two employer references and one personal reference. Include each person's name, how
+                                    you know them and their contact details.
+                                </p>
+                                <p class="form-hint">
+                                    If you have no previous employment history, please include three personal
+                                    references.
+                                </p>
+                                <div class="apply-fields">
+                                    <div class="form-field">
+                                        <label class="form-label" for="apply-ref-1"
+                                            >Reference 1, employer or personal</label
+                                        >
+                                        <input
+                                            class="form-input"
+                                            id="apply-ref-1"
+                                            name="reference_1"
+                                            maxlength="300"
+                                            placeholder="Name, role or relationship, email or phone"
+                                            required
+                                            data-error="apply-ref-1-error"
+                                        />
+                                        <p class="form-error" id="apply-ref-1-error">
+                                            <span class="util-visually-hidden">Error: </span>Enter your first
+                                            reference's name, how you know them and their contact details
+                                        </p>
+                                    </div>
+                                    <div class="form-field">
+                                        <label class="form-label" for="apply-ref-2"
+                                            >Reference 2, employer or personal</label
+                                        >
+                                        <input
+                                            class="form-input"
+                                            id="apply-ref-2"
+                                            name="reference_2"
+                                            maxlength="300"
+                                            placeholder="Name, role or relationship, email or phone"
+                                            required
+                                            data-error="apply-ref-2-error"
+                                        />
+                                        <p class="form-error" id="apply-ref-2-error">
+                                            <span class="util-visually-hidden">Error: </span>Enter your second
+                                            reference's name, how you know them and their contact details
+                                        </p>
+                                    </div>
+                                    <div class="form-field">
+                                        <label class="form-label" for="apply-ref-3">Reference 3, personal</label>
+                                        <input
+                                            class="form-input"
+                                            id="apply-ref-3"
+                                            name="reference_3"
+                                            maxlength="300"
+                                            placeholder="Name, relationship, email or phone"
+                                            required
+                                            data-error="apply-ref-3-error"
+                                        />
+                                        <p class="form-error" id="apply-ref-3-error">
+                                            <span class="util-visually-hidden">Error: </span>Enter your third
+                                            reference's name, how you know them and their contact details
+                                        </p>
+                                    </div>
+                                </div>
+                            </section>
+                            <section class="apply-question" aria-labelledby="apply-q17">
+                                <h2 class="apply-question-title" id="apply-q17">
+                                    <span class="apply-question-number">17</span>
+                                    <span>Final message <span class="form-optional">(optional)</span></span>
+                                </h2>
+                                <div class="form-field">
+                                    <label class="form-label" for="apply-final"
+                                        >Anything else you would like to add?</label
+                                    >
+                                    <textarea
+                                        class="form-input form-textarea"
+                                        id="apply-final"
+                                        name="final_message"
+                                        rows="5"
+                                        maxlength="3000"
+                                    ></textarea>
+                                </div>
+                            </section>
+
+                            <!-- Spam trap: hidden from people, filled in by bots -->
+                            <div class="util-visually-hidden" aria-hidden="true">
+                                <label for="apply-website">Leave this empty</label>
+                                <input id="apply-website" name="website" tabindex="-1" autocomplete="off" />
+                            </div>
+                            <div class="form-actions apply-actions">
+                                <button class="btn btn-secondary apply-back" type="button" hidden>Back</button>
+                                <button class="btn btn-primary btn-block" type="submit">Submit application</button>
+                                <p class="form-status" id="apply-status" role="alert"></p>
+                            </div>
+                        </form>
+
+                        <div class="form-thanks" id="apply-thanks" hidden>
+                            <h2 class="form-thanks-title" tabindex="-1">Thank you for applying.</h2>
+                            <p class="form-thanks-text">
+                                Your application is now under review, and if you are successful, you will receive a
+                                response within 14 days. Thank you for your patience, and speak to you soon!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="foot-bar">
+            <div class="foot-layout layout-container">
+                <a class="foot-brand" href="home.html">
+                    <img class="foot-brand-logo" src="assets/logo.png" width="362" height="616" alt="" loading="lazy" />
+                    <span>The Cat Matchmaker</span>
+                </a>
+                <nav aria-label="Footer">
+                    <ul class="foot-links" role="list">
+                        <li><a class="foot-link" href="cat-owners.html">For cat owners</a></li>
+                        <li><a class="foot-link" href="cat-sitters.html">For cat sitters</a></li>
+                        <li>
+                            <a class="foot-link" href="https://www.catsandkittenssitter.co.uk"
+                                >Cats and Kittens Sitter</a
+                            >
+                        </li>
+                    </ul>
+                </nav>
+                <p class="foot-copyright-text">
+                    © 2026 The Cat Matchmaker, by Cats and Kittens Sitter. Vetted cat sitters across the UK.
+                </p>
+            </div>
+        </footer>
+    </body>
+</html>
