@@ -904,7 +904,14 @@
                                     <span class="form-hint" id="apply-radius-hint"
                                         >A radius is the straight-line distance from your home in any direction. For
                                         example, <strong>up to 5 miles</strong>, or
-                                        <strong>East London (E14, E3, E1)</strong></span
+                                        <strong>East London (E14, E3, E1)</strong>.</span
+                                    >
+                                    <span class="form-hint" id="apply-radius-map-hint"
+                                        >(You can use
+                                        <a href="https://www.calcmaps.com/map-radius/" target="_blank" rel="noopener"
+                                            >this public resource</a
+                                        >
+                                        to visualise your travel radius, just enter your postcode)</span
                                     >
                                     <input
                                         class="form-input"
@@ -913,7 +920,7 @@
                                         maxlength="200"
                                         required
                                         data-error="apply-radius-error"
-                                        aria-describedby="apply-radius-hint"
+                                        aria-describedby="apply-radius-hint apply-radius-map-hint"
                                     />
                                     <p class="form-error" id="apply-radius-error">
                                         <span class="util-visually-hidden">Error: </span>Enter how far you can travel,
