@@ -782,33 +782,6 @@ details details {
     opacity: 0;
 }
 
-.cmm-main {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 2em 1em;
-}
-
-.cmm-apply {
-    padding: 1em 2em;
-    margin: 2em;
-    border-radius: 10px;
-    background-color: var(--color-accent-cream);
-    border: none;
-    cursor: pointer;
-    transition: background-color 0.3s ease-in-out;
-    font-family: "Sora", sans-serif;
-    font-size: 1rem;
-}
-
-.cmm-apply:hover,
-.cmm-apply:active,
-.cmm-apply:focus {
-    background-color: var(--color-accent-cream-dark);
-}
-
 /* --- Social Media Embeds --- */
 .social-embed-container {
     display: flex;

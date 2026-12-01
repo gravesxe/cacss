@@ -20,12 +20,29 @@
  */
 
 /**
- * Converts a Date object to ISO string format (YYYY-MM-DD)
- * Used for HTML5 date input min/max attributes
+ * Converts a Date object to YYYY-MM-DD in the visitor's local time zone.
+ * Used for HTML5 date input min/max attributes. (toISOString() would use UTC,
+ * which is a day behind between midnight and 1am during British Summer Time.)
  * @param {Date} date - The date to convert
  * @returns {string} Date in YYYY-MM-DD format
  */
-const getDateString = date => date.toISOString().split("T")[0];
+const getDateString = date => {
+    const year = date.getFullYear();
+    const month = String(date.getMonth() + 1).padStart(2, "0");
+    const day = String(date.getDate()).padStart(2, "0");
+    return `${year}-${month}-${day}`;
+};
+
+/**
+ * Parses a date input value (YYYY-MM-DD) as local midnight.
+ * @param {string} value - The input's value
+ * @returns {Date|null} The date, or null if the value is empty or invalid
+ */
+const parseDateInput = value => {
+    if (!value) return null;
+    const date = new Date(`${value}T00:00`);
+    return Number.isNaN(date.getTime()) ? null : date;
+};
 
 /**
  * Trims leading/trailing whitespace from common text inputs.
@@ -282,31 +299,42 @@ const tomorrow = new Date();
 tomorrow.setDate(tomorrow.getDate() + 1);
 const tomorrowStr = getDateString(tomorrow);
 
+// End date can't be before tomorrow, even before a start date is picked
+endDateInput?.setAttribute("min", tomorrowStr);
+
 // Set minimum date for start date input (prevents past date selection)
 if (startDateInput) {
     startDateInput.setAttribute("min", tomorrowStr);
 
     // When start date changes, update end date constraints
     startDateInput.addEventListener("change", () => {
-        const startDate = new Date(startDateInput.value);
+        const startDate = parseDateInput(startDateInput.value);
+
+        // Start date cleared: fall back to the default minimum
+        if (!startDate) {
+            endDateInput?.setAttribute("min", tomorrowStr);
+            return;
+        }
+
+        // End date must be at least 1 day after start date
         const minEndDate = new Date(startDate);
         minEndDate.setDate(minEndDate.getDate() + 1);
         const minEndDateStr = getDateString(minEndDate);
-
-        // End date must be at least 1 day after start date
         endDateInput?.setAttribute("min", minEndDateStr);
 
         // Clear end date if it's now before the new minimum
-        if (endDateInput?.value && new Date(endDateInput.value) < minEndDate) {
+        // (YYYY-MM-DD strings compare correctly as text)
+        if (endDateInput?.value && endDateInput.value < minEndDateStr) {
             endDateInput.value = "";
         }
     });
 }
 
-// Validate end date on change (prevent past dates)
+// Validate end date on change (prevent dates before the current minimum)
 if (endDateInput) {
     endDateInput.addEventListener("change", () => {
-        if (new Date(endDateInput.value) < tomorrow) {
+        const minEndDateStr = endDateInput.getAttribute("min") || tomorrowStr;
+        if (endDateInput.value && endDateInput.value < minEndDateStr) {
             endDateInput.value = "";
         }
     });
@@ -497,7 +525,8 @@ if (noneCheckbox) {
  */
 if (hamburgerBtn && hamburgerMenu) {
     hamburgerBtn.addEventListener("click", () => {
-        hamburgerMenu.classList.toggle("display-none-hamburger");
+        const isHidden = hamburgerMenu.classList.toggle("display-none-hamburger");
+        hamburgerBtn.setAttribute("aria-expanded", String(!isHidden));
     });
 }
 
@@ -599,3 +628,42 @@ function createImageGallery(containerSelector) {
 
 // Initialize gallery on page load
 createImageGallery(".gallery-container");
+
+/**
+ * ============================================================================
+ * SECTION 9: YEARS OF EXPERIENCE
+ * ============================================================================
+ * Same as initYearsCount in the-cat-matchmaker/js/main.js.
+ * Writes the number of years as a word. It goes up each anniversary month
+ * (data-anniversary-month), so the count only changes once a full year has
+ * passed. The word in the HTML is what people see without JavaScript.
+ */
+const YEAR_WORDS = [
+    "zero",
+    "one",
+    "two",
+    "three",
+    "four",
+    "five",
+    "six",
+    "seven",
+    "eight",
+    "nine",
+    "ten",
+    "eleven",
+    "twelve",
+];
+
+function initYearsCount() {
+    for (const el of document.querySelectorAll(".sitters-years")) {
+        const startYear = Number(el.dataset.startYear);
+        const anniversaryMonth = Number(el.dataset.anniversaryMonth) || 1;
+        if (!startYear) continue;
+        const now = new Date();
+        // Months are 1 to 12 here, so this counts anniversaries already reached.
+        const passed = now.getFullYear() - startYear - (now.getMonth() + 1 < anniversaryMonth ? 1 : 0);
+        if (passed >= 0 && passed < YEAR_WORDS.length) el.textContent = YEAR_WORDS[passed];
+    }
+}
+
+initYearsCount();
