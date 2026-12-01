@@ -2207,6 +2207,16 @@
         & tbody th {
             font-weight: var(--weight-semibold);
         }
+
+        /* One service with two prices: a second row under the first, sharing its label */
+        & tbody tr.owners-prices-group > td {
+            padding-block-end: var(--space-2);
+            border-block-end: 0;
+        }
+
+        & tbody tr.owners-prices-sub > td {
+            padding-block-start: 0;
+        }
     }
 
     .owners-prices-length,
@@ -2249,6 +2259,21 @@
 
             & tbody tr:not(:last-child) {
                 border-block-end: 1px solid var(--line);
+            }
+
+            /* The two rows of one service stay together as a single card */
+            & tbody tr.owners-prices-group {
+                padding-block-end: 0;
+                border-block-end: 0;
+            }
+
+            & tbody tr.owners-prices-sub {
+                padding-block-start: 0;
+            }
+
+            & tbody tr.owners-prices-group > td,
+            & tbody tr.owners-prices-sub > td {
+                padding-block: var(--space-1);
             }
 
             & tbody th {
