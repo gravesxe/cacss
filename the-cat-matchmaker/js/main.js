@@ -6,13 +6,14 @@
 // 3. Forms: keeps screen readers in step with the visible error messages.
 // 4. Enquiry form: tidies phone numbers, postcodes and so on as people type,
 //    then sends the enquiry to the Google Apps Script web app named in the
-//    form's action (see apps-script/enquiry-form.gs), which emails the owner.
+//    form's action, which emails the owner. The script's source is kept
+//    outside this repo, in cat-matchmaker-notes/apps-script.
 // 5. Sitter application form (apply.html): the same formatting, plus
 //    DD/MM/YYYY dates and file uploads, sent as JSON to the Apps Script
 //    behind the original Cats and Kittens Sitter application form.
 
 if (!Object.hasOwn(HTMLElement.prototype, "popover")) {
-    import("https://unpkg.com/@oddbird/popover-polyfill@latest/dist/popover.min.js");
+    import("https://unpkg.com/@oddbird/popover-polyfill@0.7.3/dist/popover.min.js");
 }
 
 const isPopoverOpen = element => {
