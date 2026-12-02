@@ -493,18 +493,20 @@ function initApplyForm(form, syncField) {
         input?.addEventListener("input", event => format(input, event));
     }
 
-    // Phone: UK numbers as "07123 456789". Other countries take 4 to 14
-    // digits after the code chosen in the dropdown.
+    // Phone: the number goes after the code chosen in the dropdown, so a UK
+    // number is typed without its first 0, as "7123 456789". The 0 is put back
+    // when sending, since the Apps Script expects UK numbers as "07123 456789".
+    // Other countries take 4 to 14 digits.
     const phone = field("phone");
     const phoneCountry = document.getElementById("apply-phone-country");
     const phoneHint = document.getElementById("apply-phone-hint");
     const phoneErrorText = document.getElementById(phone.dataset.error).lastChild;
     const phoneRules = {
         uk: {
-            maxLength: 12,
-            pattern: "0\\d{4} \\d{6}",
-            hint: "For example 07123 456789",
-            error: "Enter your full phone number, 11 digits starting with 0",
+            maxLength: 11,
+            pattern: "[1-9]\\d{3} \\d{6}",
+            hint: "Without the first 0, for example 7123 456789",
+            error: "Enter your phone number without the first 0, 10 digits",
         },
         other: {
             maxLength: 20,
@@ -516,7 +518,13 @@ function initApplyForm(form, syncField) {
     const isUk = () => phoneCountry.value === "+44";
 
     const formatPhone = () => {
-        if (isUk()) return formatters.phone(phone);
+        if (isUk()) {
+            // Drop a pasted +44 or 0044, then the 0 people type out of habit.
+            let digits = phone.value.trim().replace(/^(\+|00)\s*4\s*4/, "").replace(/\D+/g, "");
+            digits = digits.replace(/^0+/, "").slice(0, 10);
+            phone.value = digits.length > 4 ? `${digits.slice(0, 4)} ${digits.slice(4)}` : digits;
+            return;
+        }
         let value = phone.value;
         // A pasted "+33 6…" loses the code, which the dropdown already holds.
         if (value.trim().startsWith("+")) {
@@ -775,8 +783,14 @@ function initApplyForm(form, syncField) {
                 }
             }
             payload.availability = data.getAll("availability");
-            // UK numbers go as typed, like the original form. Others carry their code.
-            if (!isUk()) payload.phone = `${phoneCountry.value} ${payload.phone}`;
+            // UK numbers get their 0 back ("07123 456789"), as the script expects.
+            // Others carry their code.
+            if (isUk()) {
+                const digits = `0${payload.phone.replace(/\D+/g, "")}`;
+                payload.phone = `${digits.slice(0, 5)} ${digits.slice(5)}`;
+            } else {
+                payload.phone = `${phoneCountry.value} ${payload.phone}`;
+            }
 
             submitButton.textContent = "Preparing your files…";
             const idFile = field("proof_of_id").files[0];
